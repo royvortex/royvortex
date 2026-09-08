@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./roy.png" alt="Roy" width="180">
+  <img src="./Roy.png" alt="Roy" width="180">
 </p>
 
 ![GitHub stats](https://github-readme-stats-one-dun-87.vercel.app/api?hide=javascript&username=royvortex&count_private=true&theme=dark&show_icons=true)
