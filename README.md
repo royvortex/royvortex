@@ -7,5 +7,5 @@
 <!---
 Show GitHub Activities
 
-[![royvortex's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=pipi-bear&bg_color=f90100&color=fffcfd&point=f5c0c7&line=fef8f9)](https://github.com/pipi-bear/github-readme-activity-graph)
+[![royvortex's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=pipi-bear&bg_color=f90100&color=fffcfd&point=f5c0c7&line=fef8f9)](https://github.com/royvortex/github-readme-activity-graph)
 -->
